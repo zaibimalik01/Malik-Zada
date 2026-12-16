@@ -17,7 +17,7 @@ A professional personal profile website for Malik Zada — AI Developer, Digital
 
 ## 🌐 Live Demo
 
-👉 https://zaibimalik01.github.io/zaibimalik01/
+👉 https://zaibimalik01.github.io/Malik-Zada/
 
 ## 🛠 Technologies Used
 
