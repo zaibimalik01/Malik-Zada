@@ -1,34 +1,23 @@
 A modern, premium, and fully responsive Digital Contact Card built using pure HTML, CSS, and JavaScript.
 
-Inspired by Apple Vision Pro, Apple Wallet, Nothing OS, Cyberpunk 2077, and modern Glassmorphism UI.
+A professional personal profile website for Malik Zada — AI Developer, Digital Creator and Web Developer.
 
 ## ✨ Features
 
-- 💎 Premium Glassmorphism Design
-- 🌌 Animated Aurora Background
-- 👤 Animated Profile Card
-- ✅ Verified Badge
-- 🟢 Online Status
-- ⌨️ Typing Animation
+- 💼 Professional, clean and premium design
+- 👤 Profile card with verified badge and availability status
 - 🎨 Dark & Light Mode
-- 📱 Mobile Friendly
-- ⚡ Fast Loading
-- 🎭 Smooth Animations
-- 📇 Download Contact (VCF)
-- 📷 QR Code Generator
-- 📤 Native Share API
+- 📱 Fully responsive, mobile-first layout
+- 🔗 Beautiful brand icons for WhatsApp, Instagram, TikTok, Snapchat, Facebook, GitHub, Email and Call
+- 📷 Styled website QR code (rounded modules, gradient, centre logo) with PNG download
+- 📇 Save Contact (VCF download)
+- 📤 Native Share API with copy-link fallback
 - 📋 Copy Email & Phone
-- 🔋 Battery Indicator (Supported Devices)
-- 🌐 Network Status
-- 🕒 Live Clock & Date
-- 📈 Scroll Progress Bar
-- ⬆️ Back To Top Button
-- 📲 Installable PWA
-- 📡 Offline Support
+- ⚡ Fast loading, single-file website
 
 ## 🌐 Live Demo
 
-Coming Soon...
+👉 https://zaibimalik01.github.io/zaibimalik01/
 
 ## 🛠 Technologies Used
 
