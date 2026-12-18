@@ -7,6 +7,7 @@
 <meta name="description" content="Malik Zada — AI Developer, Digital Creator and Web Developer. Connect on WhatsApp, Instagram, TikTok, GitHub and more.">
 <meta name="theme-color" content="#0b1220">
 <link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
 <meta property="og:title" content="Malik Zada — Digital Contact Card">
 <meta property="og:description" content="AI Developer · Digital Creator · Web Developer — connect with me.">
 <meta property="og:type" content="website">
@@ -380,7 +381,7 @@ const toTop=document.getElementById('toTop');
 addEventListener('scroll',()=>toTop.classList.toggle('show',scrollY>320),{passive:true});
 toTop.onclick=()=>scrollTo({top:0,behavior:'smooth'});
 </script>
-<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('service-worker.js');</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('service-worker.js',{scope:'./',updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});</script>
 </body>
 </html>
 .tile:hover .ic{transform:translateY(-4px) scale(1.06)}
