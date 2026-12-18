@@ -115,6 +115,7 @@ body.light .status{color:#15803d}
 .tile span{font-size:.76rem;color:var(--muted);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tile .arrow{margin-left:auto;color:var(--muted);flex:none;font-size:.95rem;transition:transform .2s,color .2s}
 .tile:hover .arrow{transform:translate(2px,-2px);color:var(--gold)}
+.tile:hover .ic{transform:translateY(-4px) scale(1.06)}
 .ic.whatsapp{background:linear-gradient(145deg,#2ee06f,#128c7e)}
 .ic.instagram{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)}
 .ic.tiktok{background:linear-gradient(145deg,#25f4ee,#161823 45%,#161823 55%,#fe2c55)}
@@ -388,4 +389,3 @@ toTop.onclick=()=>scrollTo({top:0,behavior:'smooth'});
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('service-worker.js',{scope:'./',updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});</script>
 </body>
 </html>
-.tile:hover .ic{transform:translateY(-4px) scale(1.06)}

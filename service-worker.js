@@ -1,4 +1,4 @@
-const C = 'malik-zada-v3';
+const C = 'malik-zada-v4';
 const CORE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './icon.svg'];
 
 self.addEventListener('install', (e) => {
