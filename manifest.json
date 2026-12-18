@@ -1,11 +1,19 @@
 {
   "name": "Malik Zada — Digital Contact Card",
   "short_name": "Malik Zada",
+  "description": "Malik Zada — AI Developer, Digital Creator and Web Developer. Digital contact card.",
+  "lang": "en",
+  "dir": "ltr",
+  "id": "./",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#0b1220",
+  "categories": [
+    "social",
+    "productivity"
+  ],
   "icons": [
     {
       "src": "icon-192.png",
@@ -25,6 +33,5 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ],
-  "id": "./"
+  ]
 }
